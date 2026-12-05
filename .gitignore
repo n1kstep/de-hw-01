@@ -3,3 +3,8 @@
 __pycache__/
 data/
 .ipynb_checkpoints/
+.env.hw2
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml

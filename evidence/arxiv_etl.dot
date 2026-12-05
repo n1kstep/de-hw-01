@@ -1,0 +1,8 @@
+digraph arxiv_etl {
+	graph [label=arxiv_etl labelloc=t rankdir=LR]
+	dbt_build [color="#000000" fillcolor="#f0ede4" label=dbt_build shape=rectangle style="filled,rounded"]
+	load_batch [color="#000000" fillcolor="#f0ede4" label=load_batch shape=rectangle style="filled,rounded"]
+	mark_complete [color="#000000" fillcolor="#f0ede4" label=mark_complete shape=rectangle style="filled,rounded"]
+	dbt_build -> mark_complete
+	load_batch -> dbt_build
+}

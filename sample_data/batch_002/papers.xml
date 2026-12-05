@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <id>urn:demo:batch_002</id><title>IR demo</title><updated>2025-11-02T12:00:00Z</updated>
+  <entry>
+    <id>https://arxiv.org/abs/2510.90001v2</id>
+    <title>Retrieval with short queries</title>
+    <summary>Учебная статья A. Уточнена методика оценки.</summary>
+    <author><name>Example Computer Science Group</name></author>
+    <category term="cs.IR"/><arxiv:primary_category term="cs.IR"/>
+    <published>2025-10-01T08:00:00Z</published><updated>2025-10-10T09:00:00Z</updated>
+    <link rel="alternate" href="https://arxiv.org/abs/2510.90001v2"/>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2510.90002v2</id>
+    <title>Ranking multilingual documents</title>
+    <summary>Учебная статья B. Уточнена методика оценки.</summary>
+    <author><name>Example Information Systems Group</name></author>
+    <category term="cs.CL"/><category term="cs.IR"/><arxiv:primary_category term="cs.CL"/>
+    <published>2025-10-01T08:00:00Z</published><updated>2025-10-10T09:00:00Z</updated>
+    <link rel="alternate" href="https://arxiv.org/abs/2510.90002v2"/>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2510.90003v1</id>
+    <title>Indexing text collections</title>
+    <summary>Учебная статья C. Исходная аннотация.</summary>
+    <author><name>Example Search Systems Group</name></author>
+    <category term="cs.IR"/><arxiv:primary_category term="cs.IR"/>
+    <published>2025-10-01T08:00:00Z</published><updated>2025-10-01T08:00:00Z</updated>
+    <link rel="alternate" href="https://arxiv.org/abs/2510.90003v1"/>
+  </entry>
+</feed>
