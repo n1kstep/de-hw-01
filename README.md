@@ -4,6 +4,12 @@
 
 ## Как идут данные
 
+```text
+manifest.json → stg.batches
+                    ↓
+papers.xml → stg.documents → stg.paper_entries → ods.arxiv_papers → dds.arxiv_paper_history
+```
+
 1. `load_batch` прочитает `manifest.json` и перечисленные в нём XML из выбранного каталога. Сверит SHA-256 файлов и за одну транзакцию запишет пакет в `stg.batches`, а исходный XML целиком в `stg.documents`.
 2. `dbt_build` выполнит `dbt build`. Представление `stg.paper_entries` разберёт Atom на статьи. Из записей текущего пакета модель обновит `ods.arxiv_papers`, затем snapshot запишет изменения в `dds.arxiv_paper_history`. dbt запускает тесты по ходу сборки.
 3. `mark_complete` заполнит `built_at` после успешной сборки. Airflow выполняет один запуск этого DAG за раз. У задач чтения и отметки есть одна повторная попытка.
