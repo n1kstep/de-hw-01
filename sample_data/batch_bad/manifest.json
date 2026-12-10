@@ -1,7 +1,1 @@
-{
-  "batch_id": "batch_bad",
-  "observed_at": "2025-11-03T12:00:00Z",
-  "files": {
-    "papers.xml": "37b17423b62e40b753cf8259266ef220ba1906a58d499d5165dbb015df5eea65"
-  }
-}
+{"observed_at": "2025-11-03T12:00:00Z"}

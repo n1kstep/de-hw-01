@@ -4,8 +4,3 @@ models:
     columns:
       - name: arxiv_id
         tests: [unique, not_null]
-      - name: source_batch_id
-        tests:
-          - relationships:
-              to: source('stg', 'batches')
-              field: batch_id

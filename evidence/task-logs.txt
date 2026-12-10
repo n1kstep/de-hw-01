@@ -1,37 +1,37 @@
-run_id=hw2_175046_1_batch_001/task_id=dbt_build/attempt=1.log
-[2026-12-05T17:50:49.400+0000] {subprocess.py:106} INFO - 17:50:49  Done. PASS=10 WARN=0 ERROR=0 SKIP=0 TOTAL=10
-[2026-12-05T17:50:49.576+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=dbt_build, run_id=hw2_175046_1_batch_001, execution_date=20261205T175046, start_date=20261205T175047, end_date=20261205T175049
-run_id=hw2_175046_1_batch_001/task_id=load_batch/attempt=1.log
-[2026-12-05T17:50:46.825+0000] {subprocess.py:106} INFO - batch_001: записано документов 1
-[2026-12-05T17:50:46.842+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=load_batch, run_id=hw2_175046_1_batch_001, execution_date=20261205T175046, start_date=20261205T175046, end_date=20261205T175046
-run_id=hw2_175046_1_batch_001/task_id=mark_complete/attempt=1.log
-[2026-12-05T17:50:50.807+0000] {subprocess.py:106} INFO - batch_001: built_at=2026-12-05T17:50:50.807423+00:00
-[2026-12-05T17:50:50.825+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=mark_complete, run_id=hw2_175046_1_batch_001, execution_date=20261205T175046, start_date=20261205T175050, end_date=20261205T175050
-run_id=hw2_175046_2_batch_002/task_id=dbt_build/attempt=1.log
-[2026-12-05T17:50:56.343+0000] {subprocess.py:106} INFO - 17:50:56  Done. PASS=10 WARN=0 ERROR=0 SKIP=0 TOTAL=10
-[2026-12-05T17:50:56.549+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=dbt_build, run_id=hw2_175046_2_batch_002, execution_date=20261205T175052, start_date=20261205T175054, end_date=20261205T175056
-run_id=hw2_175046_2_batch_002/task_id=load_batch/attempt=1.log
-[2026-12-05T17:50:53.758+0000] {subprocess.py:106} INFO - batch_002: записано документов 1
-[2026-12-05T17:50:53.777+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=load_batch, run_id=hw2_175046_2_batch_002, execution_date=20261205T175052, start_date=20261205T175053, end_date=20261205T175053
-run_id=hw2_175046_2_batch_002/task_id=mark_complete/attempt=1.log
-[2026-12-05T17:50:56.916+0000] {subprocess.py:106} INFO - batch_002: built_at=2026-12-05T17:50:56.916476+00:00
-[2026-12-05T17:50:56.935+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=mark_complete, run_id=hw2_175046_2_batch_002, execution_date=20261205T175052, start_date=20261205T175056, end_date=20261205T175056
-run_id=hw2_175046_3_batch_002/task_id=dbt_build/attempt=1.log
-[2026-12-05T17:51:02.174+0000] {subprocess.py:106} INFO - 17:51:02  Done. PASS=10 WARN=0 ERROR=0 SKIP=0 TOTAL=10
-[2026-12-05T17:51:02.340+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=dbt_build, run_id=hw2_175046_3_batch_002, execution_date=20261205T175059, start_date=20261205T175100, end_date=20261205T175102
-run_id=hw2_175046_3_batch_002/task_id=load_batch/attempt=1.log
-[2026-12-05T17:50:59.850+0000] {subprocess.py:106} INFO - batch_002: вход уже принят; повторяем dbt build
-[2026-12-05T17:50:59.866+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=load_batch, run_id=hw2_175046_3_batch_002, execution_date=20261205T175059, start_date=20261205T175059, end_date=20261205T175059
-run_id=hw2_175046_3_batch_002/task_id=mark_complete/attempt=1.log
-[2026-12-05T17:51:02.624+0000] {subprocess.py:106} INFO - batch_002: built_at=2026-12-05T17:50:56.916476+00:00
-[2026-12-05T17:51:02.641+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=mark_complete, run_id=hw2_175046_3_batch_002, execution_date=20261205T175059, start_date=20261205T175102, end_date=20261205T175102
-run_id=hw2_175046_4_batch_bad/task_id=dbt_build/attempt=1.log
-[2026-12-05T17:51:08.232+0000] {subprocess.py:106} INFO - 17:51:08  4 of 10 SKIP relation ods.arxiv_papers ......................................... [SKIP]
-[2026-12-05T17:51:08.235+0000] {subprocess.py:106} INFO - 17:51:08  8 of 10 SKIP relation dds.arxiv_paper_history .................................. [SKIP]
-[2026-12-05T17:51:08.254+0000] {subprocess.py:106} INFO - 17:51:08  Failure in test duplicate_revision (data_tests/duplicate_revision.sql)
-[2026-12-05T17:51:08.255+0000] {subprocess.py:106} INFO - 17:51:08    Got 1 result, configured to fail if != 0
-[2026-12-05T17:51:08.255+0000] {subprocess.py:106} INFO - 17:51:08  Done. PASS=2 WARN=0 ERROR=1 SKIP=7 TOTAL=10
-[2026-12-05T17:51:08.403+0000] {taskinstance.py:1242} INFO - Marking task as FAILED. dag_id=arxiv_etl, task_id=dbt_build, run_id=hw2_175046_4_batch_bad, execution_date=20261205T175105, start_date=20261205T175106, end_date=20261205T175108
-run_id=hw2_175046_4_batch_bad/task_id=load_batch/attempt=1.log
-[2026-12-05T17:51:05.972+0000] {subprocess.py:106} INFO - batch_bad: записано документов 1
-[2026-12-05T17:51:05.989+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=load_batch, run_id=hw2_175046_4_batch_bad, execution_date=20261205T175105, start_date=20261205T175105, end_date=20261205T175105
+run_id=hw2_1796926557_batch_001/task_id=dbt_build/attempt=1.log
+[2026-12-10T18:16:01.004+0000] {subprocess.py:106} INFO - 18:16:01  Done. PASS=9 WARN=0 ERROR=0 SKIP=0 TOTAL=9
+[2026-12-10T18:16:01.140+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=dbt_build, run_id=hw2_1796926557_batch_001, execution_date=20261210T181557, start_date=20261210T181559, end_date=20261210T181601
+run_id=hw2_1796926557_batch_001/task_id=load_batch/attempt=1.log
+[2026-12-10T18:15:58.205+0000] {subprocess.py:106} INFO - batch_001: files=1
+[2026-12-10T18:15:58.221+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=load_batch, run_id=hw2_1796926557_batch_001, execution_date=20261210T181557, start_date=20261210T181558, end_date=20261210T181558
+run_id=hw2_1796926557_batch_001/task_id=mark_complete/attempt=1.log
+[2026-12-10T18:16:02.134+0000] {subprocess.py:106} INFO - batch_001: built_at=2026-12-10T18:16:02.134112+00:00
+[2026-12-10T18:16:02.149+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=mark_complete, run_id=hw2_1796926557_batch_001, execution_date=20261210T181557, start_date=20261210T181602, end_date=20261210T181602
+run_id=hw2_1796926563_batch_002/task_id=dbt_build/attempt=1.log
+[2026-12-10T18:16:07.464+0000] {subprocess.py:106} INFO - 18:16:07  Done. PASS=9 WARN=0 ERROR=0 SKIP=0 TOTAL=9
+[2026-12-10T18:16:07.613+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=dbt_build, run_id=hw2_1796926563_batch_002, execution_date=20261210T181604, start_date=20261210T181606, end_date=20261210T181607
+run_id=hw2_1796926563_batch_002/task_id=load_batch/attempt=1.log
+[2026-12-10T18:16:05.006+0000] {subprocess.py:106} INFO - batch_002: files=1
+[2026-12-10T18:16:05.021+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=load_batch, run_id=hw2_1796926563_batch_002, execution_date=20261210T181604, start_date=20261210T181604, end_date=20261210T181605
+run_id=hw2_1796926563_batch_002/task_id=mark_complete/attempt=1.log
+[2026-12-10T18:16:08.243+0000] {subprocess.py:106} INFO - batch_002: built_at=2026-12-10T18:16:08.243319+00:00
+[2026-12-10T18:16:08.258+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=mark_complete, run_id=hw2_1796926563_batch_002, execution_date=20261210T181604, start_date=20261210T181608, end_date=20261210T181608
+run_id=hw2_1796926570_batch_002/task_id=dbt_build/attempt=1.log
+[2026-12-10T18:16:13.639+0000] {subprocess.py:106} INFO - 18:16:13  Done. PASS=9 WARN=0 ERROR=0 SKIP=0 TOTAL=9
+[2026-12-10T18:16:13.774+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=dbt_build, run_id=hw2_1796926570_batch_002, execution_date=20261210T181610, start_date=20261210T181612, end_date=20261210T181613
+run_id=hw2_1796926570_batch_002/task_id=load_batch/attempt=1.log
+[2026-12-10T18:16:11.182+0000] {subprocess.py:106} INFO - batch_002: already loaded
+[2026-12-10T18:16:11.200+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=load_batch, run_id=hw2_1796926570_batch_002, execution_date=20261210T181610, start_date=20261210T181611, end_date=20261210T181611
+run_id=hw2_1796926570_batch_002/task_id=mark_complete/attempt=1.log
+[2026-12-10T18:16:14.329+0000] {subprocess.py:106} INFO - batch_002: built_at=2026-12-10T18:16:08.243319+00:00
+[2026-12-10T18:16:14.344+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=mark_complete, run_id=hw2_1796926570_batch_002, execution_date=20261210T181610, start_date=20261210T181614, end_date=20261210T181614
+run_id=hw2_1796926576_batch_bad/task_id=dbt_build/attempt=1.log
+[2026-12-10T18:16:19.405+0000] {subprocess.py:106} INFO - 18:16:19  4 of 9 SKIP relation ods.arxiv_papers .......................................... [SKIP]
+[2026-12-10T18:16:19.408+0000] {subprocess.py:106} INFO - 18:16:19  7 of 9 SKIP relation dds.arxiv_paper_history ................................... [SKIP]
+[2026-12-10T18:16:19.426+0000] {subprocess.py:106} INFO - 18:16:19  Failure in test duplicate_revision (data_tests/duplicate_revision.sql)
+[2026-12-10T18:16:19.426+0000] {subprocess.py:106} INFO - 18:16:19    Got 1 result, configured to fail if != 0
+[2026-12-10T18:16:19.427+0000] {subprocess.py:106} INFO - 18:16:19  Done. PASS=2 WARN=0 ERROR=1 SKIP=6 TOTAL=9
+[2026-12-10T18:16:19.552+0000] {taskinstance.py:1242} INFO - Marking task as FAILED. dag_id=arxiv_etl, task_id=dbt_build, run_id=hw2_1796926576_batch_bad, execution_date=20261210T181616, start_date=20261210T181618, end_date=20261210T181619
+run_id=hw2_1796926576_batch_bad/task_id=load_batch/attempt=1.log
+[2026-12-10T18:16:17.189+0000] {subprocess.py:106} INFO - batch_bad: files=1
+[2026-12-10T18:16:17.204+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=arxiv_etl, task_id=load_batch, run_id=hw2_1796926576_batch_bad, execution_date=20261210T181616, start_date=20261210T181617, end_date=20261210T181617

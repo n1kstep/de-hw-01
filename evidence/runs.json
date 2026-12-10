@@ -1,6 +1,6 @@
 [
   {
-    "run_id": "hw2_175046_1_batch_001",
+    "run_id": "hw2_1796926557_batch_001",
     "batch": "batch_001",
     "state": "success",
     "tasks": {
@@ -12,7 +12,7 @@
       [
         "batch_001",
         "2025-11-01 12:00:00+00:00",
-        "2026-12-05 17:50:50.807423+00:00"
+        "2026-12-10 18:16:02.134112+00:00"
       ]
     ],
     "documents": [
@@ -47,27 +47,21 @@
         null
       ]
     ],
-    "signatures": {
-      "stg.batches": [
-        1,
-        "94a66e3bf4b5876b5764b745719dc82c"
-      ],
-      "stg.documents": [
-        1,
-        "68e3571bead9cf741b5947cccc86c685"
-      ],
-      "ods.arxiv_papers": [
-        2,
-        "ca8ad2fa24c25df742534b38c65a47a2"
-      ],
-      "dds.arxiv_paper_history": [
-        2,
-        "7d9088f644a02c3155ace2404f3a51f5"
-      ]
-    }
+    "counts": {
+      "stg.batches": 1,
+      "stg.documents": 1,
+      "ods.arxiv_papers": 2,
+      "dds.arxiv_paper_history": 2
+    },
+    "changed_tables": [
+      "stg.batches",
+      "stg.documents",
+      "ods.arxiv_papers",
+      "dds.arxiv_paper_history"
+    ]
   },
   {
-    "run_id": "hw2_175046_2_batch_002",
+    "run_id": "hw2_1796926563_batch_002",
     "batch": "batch_002",
     "state": "success",
     "tasks": {
@@ -79,12 +73,12 @@
       [
         "batch_001",
         "2025-11-01 12:00:00+00:00",
-        "2026-12-05 17:50:50.807423+00:00"
+        "2026-12-10 18:16:02.134112+00:00"
       ],
       [
         "batch_002",
         "2025-11-02 12:00:00+00:00",
-        "2026-12-05 17:50:56.916476+00:00"
+        "2026-12-10 18:16:08.243319+00:00"
       ]
     ],
     "documents": [
@@ -140,27 +134,21 @@
         null
       ]
     ],
-    "signatures": {
-      "stg.batches": [
-        2,
-        "0701e78dbd51bc99a5395899a28380ae"
-      ],
-      "stg.documents": [
-        2,
-        "0db1a33739ab6b01ab06a5d6b3c5b8d9"
-      ],
-      "ods.arxiv_papers": [
-        3,
-        "53142ee493b4b52c0b11153bee8027aa"
-      ],
-      "dds.arxiv_paper_history": [
-        4,
-        "a4db5730d59b4bdd27814a7780aca3c7"
-      ]
-    }
+    "counts": {
+      "stg.batches": 2,
+      "stg.documents": 2,
+      "ods.arxiv_papers": 3,
+      "dds.arxiv_paper_history": 4
+    },
+    "changed_tables": [
+      "stg.batches",
+      "stg.documents",
+      "ods.arxiv_papers",
+      "dds.arxiv_paper_history"
+    ]
   },
   {
-    "run_id": "hw2_175046_3_batch_002",
+    "run_id": "hw2_1796926570_batch_002",
     "batch": "batch_002",
     "state": "success",
     "tasks": {
@@ -172,12 +160,12 @@
       [
         "batch_001",
         "2025-11-01 12:00:00+00:00",
-        "2026-12-05 17:50:50.807423+00:00"
+        "2026-12-10 18:16:02.134112+00:00"
       ],
       [
         "batch_002",
         "2025-11-02 12:00:00+00:00",
-        "2026-12-05 17:50:56.916476+00:00"
+        "2026-12-10 18:16:08.243319+00:00"
       ]
     ],
     "documents": [
@@ -233,27 +221,16 @@
         null
       ]
     ],
-    "signatures": {
-      "stg.batches": [
-        2,
-        "0701e78dbd51bc99a5395899a28380ae"
-      ],
-      "stg.documents": [
-        2,
-        "0db1a33739ab6b01ab06a5d6b3c5b8d9"
-      ],
-      "ods.arxiv_papers": [
-        3,
-        "53142ee493b4b52c0b11153bee8027aa"
-      ],
-      "dds.arxiv_paper_history": [
-        4,
-        "a4db5730d59b4bdd27814a7780aca3c7"
-      ]
-    }
+    "counts": {
+      "stg.batches": 2,
+      "stg.documents": 2,
+      "ods.arxiv_papers": 3,
+      "dds.arxiv_paper_history": 4
+    },
+    "changed_tables": []
   },
   {
-    "run_id": "hw2_175046_4_batch_bad",
+    "run_id": "hw2_1796926576_batch_bad",
     "batch": "batch_bad",
     "state": "failed",
     "tasks": {
@@ -265,12 +242,12 @@
       [
         "batch_001",
         "2025-11-01 12:00:00+00:00",
-        "2026-12-05 17:50:50.807423+00:00"
+        "2026-12-10 18:16:02.134112+00:00"
       ],
       [
         "batch_002",
         "2025-11-02 12:00:00+00:00",
-        "2026-12-05 17:50:56.916476+00:00"
+        "2026-12-10 18:16:08.243319+00:00"
       ],
       [
         "batch_bad",
@@ -335,23 +312,15 @@
         null
       ]
     ],
-    "signatures": {
-      "stg.batches": [
-        3,
-        "af67fb7878cb2499f658d23ad1d9d94a"
-      ],
-      "stg.documents": [
-        3,
-        "6d78ed33fde9b049644bdaa8e0499fb2"
-      ],
-      "ods.arxiv_papers": [
-        3,
-        "53142ee493b4b52c0b11153bee8027aa"
-      ],
-      "dds.arxiv_paper_history": [
-        4,
-        "a4db5730d59b4bdd27814a7780aca3c7"
-      ]
-    }
+    "counts": {
+      "stg.batches": 3,
+      "stg.documents": 3,
+      "ods.arxiv_papers": 3,
+      "dds.arxiv_paper_history": 4
+    },
+    "changed_tables": [
+      "stg.batches",
+      "stg.documents"
+    ]
   }
 ]
