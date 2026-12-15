@@ -1,0 +1,21 @@
+name: arxiv_hw3
+version: '1.0'
+config-version: 2
+profile: arxiv
+macro-paths: ["../macros"]
+
+models:
+  arxiv_hw3:
+    +materialized: incremental
+    +incremental_strategy: delete+insert
+    +full_refresh: false
+
+seeds:
+  arxiv_hw3:
+    arxiv_seed:
+      +column_types:
+        arxiv_id: text
+        batch_id: text
+        published_date: date
+        categories: text
+        authors_count: integer

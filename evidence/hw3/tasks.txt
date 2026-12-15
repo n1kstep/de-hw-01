@@ -1,0 +1,41 @@
+hw3_1797194867_batch_001
+dbt_seed
+[2026-12-13T20:47:50.033+0000] {subprocess.py:106} INFO - 20:47:50  1 of 1 OK loaded seed file stg.arxiv_seed ...................................... [INSERT 384 in 0.08s]
+[2026-12-13T20:47:50.051+0000] {subprocess.py:106} INFO - 20:47:50  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+dbt_build
+[2026-12-13T20:47:51.682+0000] {subprocess.py:106} INFO - 20:47:51  1 of 5 OK created sql incremental model ods.arxiv_papers ....................... [SELECT 300 in 0.05s]
+[2026-12-13T20:47:51.713+0000] {subprocess.py:106} INFO - 20:47:51  2 of 5 OK created sql incremental model dm.arxiv_daily ......................... [INSERT 0 25 in 0.03s]
+[2026-12-13T20:47:51.761+0000] {subprocess.py:106} INFO - 20:47:51  4 of 5 PASS not_null_arxiv_daily_published_date ................................ [PASS in 0.05s]
+[2026-12-13T20:47:51.762+0000] {subprocess.py:106} INFO - 20:47:51  3 of 5 PASS check_papers_count ................................................. [PASS in 0.05s]
+[2026-12-13T20:47:51.771+0000] {subprocess.py:106} INFO - 20:47:51  5 of 5 PASS unique_arxiv_daily_published_date .................................. [PASS in 0.01s]
+[2026-12-13T20:47:51.788+0000] {subprocess.py:106} INFO - 20:47:51  Done. PASS=5 WARN=0 ERROR=0 SKIP=0 TOTAL=5
+mark_complete
+[2026-12-13T20:47:52.610+0000] {subprocess.py:106} INFO - batch_001: built_at=2026-12-13T20:47:52.609961+00:00
+
+hw3_1797194873_batch_002
+dbt_seed
+[2026-12-13T20:47:55.896+0000] {subprocess.py:106} INFO - 20:47:55  1 of 1 OK loaded seed file stg.arxiv_seed ...................................... [INSERT 384 in 0.11s]
+[2026-12-13T20:47:55.912+0000] {subprocess.py:106} INFO - 20:47:55  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+dbt_build
+[2026-12-13T20:47:57.836+0000] {subprocess.py:106} INFO - 20:47:57  1 of 5 OK created sql incremental model ods.arxiv_papers ....................... [INSERT 0 84 in 0.06s]
+[2026-12-13T20:47:57.858+0000] {subprocess.py:106} INFO - 20:47:57  2 of 5 OK created sql incremental model dm.arxiv_daily ......................... [INSERT 0 8 in 0.02s]
+[2026-12-13T20:47:57.907+0000] {subprocess.py:106} INFO - 20:47:57  4 of 5 PASS not_null_arxiv_daily_published_date ................................ [PASS in 0.05s]
+[2026-12-13T20:47:57.908+0000] {subprocess.py:106} INFO - 20:47:57  3 of 5 PASS check_papers_count ................................................. [PASS in 0.05s]
+[2026-12-13T20:47:57.917+0000] {subprocess.py:106} INFO - 20:47:57  5 of 5 PASS unique_arxiv_daily_published_date .................................. [PASS in 0.01s]
+[2026-12-13T20:47:57.934+0000] {subprocess.py:106} INFO - 20:47:57  Done. PASS=5 WARN=0 ERROR=0 SKIP=0 TOTAL=5
+mark_complete
+[2026-12-13T20:47:58.762+0000] {subprocess.py:106} INFO - batch_002: built_at=2026-12-13T20:47:58.762796+00:00
+
+hw3_1797194880_batch_002
+dbt_seed
+[2026-12-13T20:48:01.735+0000] {subprocess.py:106} INFO - 20:48:01  1 of 1 OK loaded seed file stg.arxiv_seed ...................................... [INSERT 384 in 0.10s]
+[2026-12-13T20:48:01.751+0000] {subprocess.py:106} INFO - 20:48:01  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+dbt_build
+[2026-12-13T20:48:03.425+0000] {subprocess.py:106} INFO - 20:48:03  1 of 5 OK created sql incremental model ods.arxiv_papers ....................... [INSERT 0 84 in 0.06s]
+[2026-12-13T20:48:03.448+0000] {subprocess.py:106} INFO - 20:48:03  2 of 5 OK created sql incremental model dm.arxiv_daily ......................... [INSERT 0 8 in 0.02s]
+[2026-12-13T20:48:03.496+0000] {subprocess.py:106} INFO - 20:48:03  4 of 5 PASS not_null_arxiv_daily_published_date ................................ [PASS in 0.05s]
+[2026-12-13T20:48:03.497+0000] {subprocess.py:106} INFO - 20:48:03  3 of 5 PASS check_papers_count ................................................. [PASS in 0.05s]
+[2026-12-13T20:48:03.506+0000] {subprocess.py:106} INFO - 20:48:03  5 of 5 PASS unique_arxiv_daily_published_date .................................. [PASS in 0.01s]
+[2026-12-13T20:48:03.523+0000] {subprocess.py:106} INFO - 20:48:03  Done. PASS=5 WARN=0 ERROR=0 SKIP=0 TOTAL=5
+mark_complete
+[2026-12-13T20:48:04.779+0000] {subprocess.py:106} INFO - batch_002: built_at=2026-12-13T20:47:58.762796+00:00

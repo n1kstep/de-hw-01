@@ -1,0 +1,3 @@
+*
+!Dockerfile
+!psycopg2_binary-2.9.10-*.whl

@@ -24,7 +24,7 @@ x-airflow: &airflow
     DBT_TARGET_PATH: /var/dbt/target
     DBT_LOG_PATH: /var/dbt/logs
   volumes:
-    - ./dags:/opt/airflow/dags:ro,z
+    - ./dags/arxiv_etl.py:/opt/airflow/dags/arxiv_etl.py:ro,z
     - ./dbt:/app/dbt:ro,z
     - ./scripts:/app/scripts:ro,z
     - ./sample_data:/app/data:ro,z

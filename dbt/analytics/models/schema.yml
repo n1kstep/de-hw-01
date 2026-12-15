@@ -1,0 +1,6 @@
+version: 2
+models:
+  - name: arxiv_daily
+    columns:
+      - name: published_date
+        tests: [unique, not_null]
